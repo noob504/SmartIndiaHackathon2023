@@ -1,0 +1,21 @@
+.react-table-container {
+    margin: 20px;
+  }
+  
+  .react-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+  }
+  
+  .react-table th,
+  .react-table td {
+    padding: 8px;
+    border: 1px solid #ddd;
+  }
+  
+  .filter-input {
+    margin-bottom: 10px;
+    padding: 5px;
+  }
+  
